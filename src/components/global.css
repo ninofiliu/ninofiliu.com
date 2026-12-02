@@ -10,7 +10,7 @@
   color: white;
 }
 *::selection {
-  background-color: red;
+  background-color: var(--color);
   color: white;
 }
 a {
